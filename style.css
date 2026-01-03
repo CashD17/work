@@ -1,0 +1,126 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    background-color: rgb(0, 0, 68);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 250px 250px 250px 250px;
+    gap: 20px;
+    grid-template-areas: 
+    "box1 box2 box3 box4"
+    "box1 box5 box6 box7";
+}
+
+.grid div {
+    border-radius: 15px;
+}
+
+.wwork {
+    padding-top: 50px;
+    background-color: rgb(255, 122, 34);
+    background-image: url(icon-work.svg);
+    background-repeat: no-repeat;
+}
+
+.bwork {
+    padding-top: 50px;
+    background-color: rgb(4, 199, 199);
+    background-image: url(icon-play.svg);
+    background-repeat: no-repeat;
+}
+
+.rwork {
+    padding-top: 50px;
+    background-color: rgb(233, 0, 0);
+    background-image: url(icon-study.svg);
+    background-repeat: no-repeat;
+}
+
+.gwork {
+    padding-top: 50px;
+    background-color: green;
+    background-image: url(icon-exercise.svg);
+    background-repeat: no-repeat;
+}
+
+.pwork {
+    padding-top: 50px;
+    background-color: rgb(150, 5, 150);
+    background-image: url(icon-social.svg);
+    background-repeat: no-repeat;
+}
+
+.ywork {
+    padding-top: 50px;
+    background-color: yellow;
+    background-image: url(icon-self-care.svg);
+    background-repeat: no-repeat;
+}
+
+.work {
+    padding: 20px;
+    height: 210px;
+    width: 100%;
+    background-color: rgb(39, 39, 100);
+}
+
+.im1 {
+    height: 60px;
+    border: 3px solid white;
+    border-radius: 100%;
+}
+
+.jeremy {
+    padding: 25px;
+    background-color: rgb(130, 62, 255);
+    color: white;
+    height: 350px;
+}
+
+.both {
+    background-color: rgb(39, 39, 100);
+    height: 540px;
+}
+
+.p1 {
+    margin-top: 30px;
+}
+
+.daily {
+    margin: 20px;
+}
+
+.p2 {
+    margin-top: 15px;
+}
+
+.ellipsis {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+
+.im2 {
+    margin-top: 15px;
+    height: 5px;
+}
+
+.p2:hover {
+    color: grey;
+}
+
+.p3:hover {
+    color: grey;
+}
